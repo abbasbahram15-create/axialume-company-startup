@@ -1,0 +1,27 @@
+*.exe
+*.syso
+*.gz
+__pycache__/
+Thumbs.db
+*.log
+*.tmp
+.env*
+
+android/build/
+*.apk
+*.jks
+*.p12
+
+# Local privacy
+.env*
+*.pem
+*.key
+*.keystore
+*.jks
+*.p12
+*.sqlite*
+*.db
+*.apk
+*.exe
+node_modules/
+.venv/

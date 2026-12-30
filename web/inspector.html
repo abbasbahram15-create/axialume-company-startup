@@ -1,0 +1,25 @@
+<section id="inspector">
+<div id="panelTabs" class="segment">
+<button data-panel="symbols" aria-pressed="true">Symbols</button>
+<button data-panel="palettes" aria-pressed="false">Colors</button>
+<button data-panel="types" aria-pressed="false">Type</button>
+</div>
+<div class="editPage" id="symbols">
+<div class="heading"><h2>Symbols <small id="symbolTotal"></small></h2><button class="text" id="changeMark"><span data-icon="magic"></span>Shuffle</button></div>
+<select aria-label="Symbol category" id="family"></select>
+<div id="marks"></div>
+</div>
+<div class="editPage" id="palettes" hidden>
+<div class="heading"><h2>Palettes <small id="paletteTotal"></small></h2></div>
+<select aria-label="Color family" id="colorGroup"></select>
+<div id="paint"><label><input type="color" aria-label="Primary color"><span></span></label><label><input type="color" aria-label="Highlight color"><span></span></label><label><input type="color" aria-label="Shadow color"><span></span></label></div>
+<div id="colors"></div>
+</div>
+<div class="editPage" id="types" hidden>
+<div class="heading"><h2>Typefaces <small id="fontTotal"></small></h2></div>
+<select aria-label="Typeface category" id="fontGroup"></select>
+<div class="styles"><select aria-label="Letter case" id="case"><option>As typed</option><option>UPPERCASE</option><option>lowercase</option><option>Title Case</option></select><input type="color" id="ink" aria-label="Name color"><button class="icon" id="resetInk" data-icon="undo" aria-label="Reset name color"></button></div>
+<label id="spacingRow">Spacing<input id="spacing" type="range" min="-5" max="14" step="1"><span id="spaceValue"></span></label>
+<select hidden id="font" aria-label="Selected typeface"></select>
+<div id="faces"></div>
+</div></section>

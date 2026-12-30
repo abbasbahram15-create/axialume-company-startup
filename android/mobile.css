@@ -1,0 +1,36 @@
+header{position:sticky;top:0;z-index:8}
+#mobileTabs{display:none}
+@media(max-width:780px){
+ header{padding:0 12px;height:56px}
+ .brand b{display:inline;font-size:15px}.brand svg{width:29px}.brand{gap:6px}
+ #about{display:none}#saved{font-size:0;gap:3px}#export{font-size:13px}.actions button{padding:0 8px}
+ #mobileTabs{display:flex;gap:4px;padding:4px;border-radius:12px;background:#191a25;margin:9px 12px 0}
+ #mobileTabs button{flex:auto;border:0;border-radius:9px;background:none;color:#b1aec6;height:40px}
+ #mobileTabs button[aria-pressed=true]{background:#37334f;color:white}
+ #mobileTabs button:last-child{flex:none;width:40px}
+ .shell{min-height:0}.shell main{padding:10px 12px 22px}
+ body:not(.discover) aside,.discover main{display:none}
+ aside{padding:14px;background:none}
+ #stage{height:clamp(270px,40svh,410px);min-height:270px}
+ .bar{padding:8px}.segment button{height:30px;padding-inline:9px}
+ .lockup{inset:14% 5% 9%}
+ .editor{padding:12px}
+ .inputs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .inputs label:last-child{display:flex;align-items:center;grid-column:1/-1;gap:20px}
+ .inputs label:last-child select{margin-top:0}
+ #marks button,#colors button{height:42px;padding:4px}
+ #colors{grid-template-columns:repeat(4,1fr)}
+ #marks,#colors{gap:6px}
+ #ideas{display:block}.line .pick{height:52px}
+ .line .icon{height:44px;width:44px}
+ .line .ico{width:20px}
+ dialog{width:95vw;padding:15px;max-height:93dvh}
+ #sample{min-height:0}#sample svg{height:23vh}
+ #settings{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+ #settings select{padding-left:6px;font-size:13px}
+ #settings #write{grid-column:1/-1;height:45px}
+ #tip{font-size:12px}
+ #toast{width:max-content;max-width:93vw}
+}
+@media(max-width:355px){.brand b{display:none}.inputs{display:flex;flex-direction:column}.inputs label{width:100%}#settings{grid-template-columns:1fr}}
+

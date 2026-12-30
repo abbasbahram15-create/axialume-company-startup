@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';font-src data:;img-src data: blob:;connect-src 'none';object-src 'none';base-uri 'none';form-action 'none'">
+<title>Axialume Logo Studio</title><style>/*STYLE*/</style></head>
+<body>
+<header><div class="brand"><!--ICON--><b>Axialume</b><i></i> Logo Studio</div><div class="actions"><button id="about" class="icon" title="About Logo Studio" aria-label="About Logo Studio" data-icon="info"></button><button id="saved"><span data-icon="heart"></span> Saved <b id="count">0</b></button><button id="export" class="primary"><span data-icon="save"></span>Export logo</button></div></header>
+<div class="shell">
+<aside>
+ <form id="brief">
+ <h1>Name generator</h1>
+ <label>Keywords <span class="muted">Optional</span><input id="keyword" maxlength="60" placeholder="e.g. light, orbit, craft" dir="auto" autocomplete="off"></label>
+ <div class="pair"><label>Industry<select id="industry"></select></label><label>Style<select id="tone"></select></label></div>
+ <button class="primary" type="submit"><span data-icon="magic"></span>Generate names</button>
+ </form>
+ <div class="heading"><h2>Ideas <small id="total"></small></h2><button id="own" class="text"><span data-icon="plus"></span>Use my name</button></div>
+ <div id="ideas"></div>
+ <footer>Check name and trademark availability before use.</footer>
+</aside>
+<main>
+ <div id="stage">
+  <div class="bar"><div class="segment" id="modes"><button>3D</button><button>Flat</button><button>Mono</button></div>
+  <div class="segment" id="themes"><button data-icon="moon" title="Dark preview" aria-label="Dark preview"></button><button data-icon="sun" title="Light preview" aria-label="Light preview"></button></div></div>
+  <div class="rings"><i></i><i></i><i></i></div>
+  <div class="lockup"><div id="sculpt" aria-label="Logo symbol"><canvas id="art"></canvas><div id="flat"></div></div><div id="lettering"></div></div>
+  <div class="bar bottom"><button id="favorite" class="icon" aria-label="Save design"></button><div class="hint"><span id="hint"></span><button id="motion" class="icon"></button><button id="recenter" title="Reset view" aria-label="Reset view" class="icon" data-icon="undo"></button></div></div>
+ </div>
+ <section class="editor">
+  <div class="inputs"><label>Brand name<input id="name" dir="auto" maxlength="44" spellcheck="false" placeholder="Your name"></label>
+  <label>Tagline<input id="tagline" dir="auto" maxlength="50" placeholder="Optional"></label>
+  <label>Typeface<select id="font"><option>Space Grotesk</option><option>Classic serif</option><option>Monospace</option><option>Clean sans</option></select></label></div>
+  <div class="options"><div><h3>Symbol</h3><div id="marks"></div></div><div><h3>Palette</h3><div id="colors"></div></div></div>
+ </section>
+</main></div>
+<dialog id="dialog"><div class="heading"><h1 id="dialogTitle"></h1><button id="close" class="icon" aria-label="Close" data-icon="close"></button></div><div id="content"></div></dialog>
+<div role="status" hidden id="toast"></div>
+<script>/*THREE*/</script><script>const D=/*SHAPES*/;
+/*APP*/</script></body></html>
